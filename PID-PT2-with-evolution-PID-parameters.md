@@ -1,3 +1,3 @@
 You should learn to create simple loops with PyConSys, before you let the evolution set the PID parameters. A good explanation of evolutional algorithms you can find here: [link](https://medium.com/@rinu.gour123/python-genetic-algorithms-with-artificial-intelligence-b8d0c7db60ac) 
 
-A full example with PT2 and PID is implemented in the test bench file in the project directory ([link](https://github.com/mck-sbs/PyConSys/blob/master/testbench_pid_pt2_evolution.py)).
+A full example with PT2 and PID is implemented in the test bench file in the project directory ([link](https://github.com/mck-sbs/PyConSys/blob/master/testbenches/testbench_pid_pt2_evolution.py)).
