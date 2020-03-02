@@ -15,7 +15,7 @@ pt1_t = 0.5
 pid_control = PIDControl(pid_p, pid_i, pid_d)
 pt1 = PT1(pt1_p, pt1_t)
 ````
-Create a list with time steps (1000 steps). The default value of delta t (0.01) is stored in the class control:
+Create a list with time steps (500 steps). The default value of delta t (0.01) is stored in the class control:
 ```
 time_steps = [x * Control.DELTA_T for x in range(0, 500)]
 ```
@@ -27,7 +27,7 @@ y_lst = []
 x_lst = []
 z_lst = []
 ```
-Now iterate through the input list and store the loop variables in the lists for plotting.
+Now iterate through the input list and store the loop variables in lists for plotting.
 ```
 e = y = x = z = i = 0
 for w in w_lst:
